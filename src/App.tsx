@@ -59,7 +59,26 @@ export default function App() {
       </section>
       <section className="content-section work-section" id="work"><div className="section-wrap">
         <div className="section-heading"><div><p className="section-index">04 / SELECTED WORK</p><h2>Building in <span className="gradient-text">public.</span></h2></div><p className="section-aside">A space for real projects, experiments, and case studies as they become ready to share.</p></div>
-        <div className="work-placeholder"><div className="work-placeholder-icon"><Layers3 size={25}/></div><div><span className="work-status"><span/> PORTFOLIO IN DEVELOPMENT</span><h3>The next chapter is being built.</h3><p>Project write-ups will appear here once their scope, role, and outcomes are ready to be documented.</p></div><span className="work-placeholder-count">COMING<br/>IN TIME</span></div>
+        <div className="project-grid">
+          <article className="project-card project-card-featured">
+            <div className="project-card-top"><span className="project-type"><Workflow size={14}/> AI & AUTOMATION</span><span className="project-state"><i/> IN DEVELOPMENT</span></div>
+            <div className="project-symbol"><Workflow size={27}/></div>
+            <h3>AI Automation Hub</h3>
+            <p className="project-summary">A central dashboard concept for managing automation workflows, monitoring run activity, reviewing errors, and understanding performance.</p>
+            <div className="project-details"><span>PROJECT FOCUS</span><p>Workflow management · Run history · Analytics · Integration readiness</p></div>
+            <div className="project-tags"><span>n8n</span><span>Make</span><span>WhatsApp</span><span>AI-assisted workflows</span></div>
+            <p className="project-footnote">Currently being developed. External integrations are not presented as active until configured and verified.</p>
+          </article>
+          <article className="project-card">
+            <div className="project-card-top"><span className="project-type"><BriefcaseBusiness size={14}/> DIGITAL BUSINESS</span><span className="project-state project-state-brand">BRAND PROJECT</span></div>
+            <div className="project-symbol project-symbol-pink"><BriefcaseBusiness size={27}/></div>
+            <h3>GadgetGeeks</h3>
+            <p className="project-summary">A technology and gadget brand with an established visual identity. A space to document its brand work, product communication, and digital content.</p>
+            <div className="project-details"><span>PROJECT FOCUS</span><p>Brand identity · Technology content · Digital presentation</p></div>
+            <div className="project-tags"><span>Brand development</span><span>Gadgets</span><span>Digital creativity</span></div>
+            <p className="project-footnote">Brand elements are treated as established assets and are not changed without approval.</p>
+          </article>
+        </div>
       </div></section>
       <section className="contact-section section-wrap" id="contact"><div className="contact-panel"><div className="contact-orb"/><p className="section-index">05 / CONTACT</p><h2>Good things start<br/>with a <span className="gradient-text">conversation.</span></h2><p className="contact-copy">Have an idea, a project, or an interesting problem to explore? Let's connect.</p><p className="contact-note">Contact links will be added after the details are confirmed.</p></div></section>
     </main>
