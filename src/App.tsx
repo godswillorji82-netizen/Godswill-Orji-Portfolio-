@@ -17,15 +17,16 @@ export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
   const closeMenu = () => setMenuOpen(false)
   return <div className="site-shell">
+    <a className="skip-link" href="#main-content">Skip to content</a>
     <div className="ambient ambient-one" /><div className="ambient ambient-two" />
     <header className="site-header">
       <a className="wordmark" href="#home" onClick={closeMenu}><span className="wordmark-mark">GO</span><span>GODSWILL ORJI<span className="wordmark-dot">.</span></span></a>
-      <button className="mobile-menu-toggle" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={menuOpen} onClick={() => setMenuOpen(v => !v)}>{menuOpen ? <X size={21}/> : <Menu size={21}/>}</button>
-      <nav className={menuOpen ? 'main-nav nav-open' : 'main-nav'} aria-label="Main navigation">
+      <button className="mobile-menu-toggle" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={menuOpen} aria-controls="primary-navigation" onClick={() => setMenuOpen(v => !v)}>{menuOpen ? <X size={21}/> : <Menu size={21}/>}</button>
+      <nav id="primary-navigation" className={menuOpen ? 'main-nav nav-open' : 'main-nav'} aria-label="Main navigation">
         <a href="#about" onClick={closeMenu}>About</a><a href="#focus" onClick={closeMenu}>What I do</a><a href="#approach" onClick={closeMenu}>Approach</a><a href="#work" onClick={closeMenu}>Selected work</a><a className="nav-contact" href="#contact" onClick={closeMenu}>Let's connect <ArrowUpRight size={15}/></a>
       </nav>
     </header>
-    <main>
+    <main id="main-content">
       <section className="hero section-wrap" id="home">
         <div className="hero-copy">
           <div className="eyebrow"><span className="status-pulse"/> PERSONAL PORTFOLIO <span className="eyebrow-line"/></div>
