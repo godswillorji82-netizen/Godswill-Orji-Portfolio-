@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowDown, ArrowRight, ArrowUpRight, Bot, BriefcaseBusiness, Code2, Cpu, Layers3, Menu, MousePointer2, Sparkles, Workflow, X } from 'lucide-react'
+import { ArrowDown, ArrowRight, ArrowUpRight, Bot, BriefcaseBusiness, Code2, Cpu, Layers3, Mail, Menu, MousePointer2, Sparkles, Workflow, X } from 'lucide-react'
 
 const focusAreas = [
   { n: '01', icon: Workflow, title: 'AI & Automation', copy: 'Exploring practical ways to connect tools, reduce repetitive work, and make digital workflows more useful.', tags: ['Workflow design', 'AI assistants', 'Process thinking'] },
@@ -80,7 +80,7 @@ export default function App() {
           </article>
         </div>
       </div></section>
-      <section className="contact-section section-wrap" id="contact"><div className="contact-panel"><div className="contact-orb"/><p className="section-index">05 / CONTACT</p><h2>Good things start<br/>with a <span className="gradient-text">conversation.</span></h2><p className="contact-copy">Have an idea, a project, or an interesting problem to explore? Let's connect.</p><p className="contact-note">Contact links will be added after the details are confirmed.</p></div></section>
+      <section className="contact-section section-wrap" id="contact"><div className="contact-panel"><div className="contact-orb"/><p className="section-index">05 / CONTACT</p><h2>Good things start<br/>with a <span className="gradient-text">conversation.</span></h2><p className="contact-copy">Have an idea, a project, or an interesting problem to explore? Let's connect.</p><a className="button button-primary contact-email-button" href="mailto:orjigodswill52@gmail.com"><Mail size={17}/> Email me <ArrowUpRight size={16}/></a><p className="contact-email-address"><a href="mailto:orjigodswill52@gmail.com">orjigodswill52@gmail.com</a></p></div></section>
     </main>
     <footer className="site-footer section-wrap"><a className="wordmark footer-wordmark" href="#home"><span className="wordmark-mark">GO</span><span>GODSWILL ORJI<span className="wordmark-dot">.</span></span></a><span className="footer-note">A DIGITAL WORK IN PROGRESS <span>·</span> © {new Date().getFullYear()} GODSWILL ORJI</span><a className="back-top" href="#home">BACK TO TOP ↑</a></footer>
   </div>
