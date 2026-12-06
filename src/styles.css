@@ -91,12 +91,14 @@ body{background:radial-gradient(ellipse at 78% 10%,rgba(91,25,190,.19),transpare
 .project-footnote{margin:auto 0 0;padding-top:23px;color:#817493;font-size:10px;line-height:1.7}
 @media(max-width:720px){.project-grid{grid-template-columns:1fr}.project-card{min-height:0;padding:23px}.project-symbol{margin:27px 0 17px}.project-card h3{font-size:23px}.project-footnote{margin-top:20px}}
 
-/* Contact action */
-.contact-email-button{position:relative;z-index:1;width:max-content;margin-top:14px}
-.contact-email-address{position:relative;z-index:1;margin:14px 0 0;color:#bda8d6;font:10px var(--mono);letter-spacing:.03em}
+/* Contact actions */
+.contact-action-group{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.contact-action-group .button{min-width:170px}
+.contact-email-address{position:relative;z-index:1;margin:16px 0 0;color:#bda8d6;font:10px var(--mono);letter-spacing:.03em;line-height:1.9}
 .contact-email-address a{color:#bda8d6;text-decoration:underline;text-decoration-color:rgba(32,217,242,.55);text-underline-offset:4px}
 .contact-email-address a:hover{color:#20d9f2}
-@media(max-width:720px){.contact-email-button{width:100%}.contact-email-address{text-align:center}}
+.contact-separator{color:#ff3cac;padding:0 5px}
+@media(max-width:720px){.contact-action-group{flex-direction:column}.contact-action-group .button{width:100%}.contact-email-address{text-align:center}.contact-separator{display:block;height:3px;visibility:hidden}}
 
 
 /* Keyboard accessibility */
