@@ -65,8 +65,8 @@ export default function App() {
             <div className="project-card-top"><span className="project-type"><Workflow size={14}/> AI & AUTOMATION</span><span className="project-state"><i/> IN DEVELOPMENT</span></div>
             <div className="project-symbol"><Workflow size={27}/></div>
             <h3>AI Automation Hub</h3>
-            <p className="project-summary">A central dashboard concept for managing automation workflows, monitoring run activity, reviewing errors, and understanding performance.</p>
-            <div className="project-details"><span>PROJECT FOCUS</span><p>Workflow management · Run history · Analytics · Integration readiness</p></div>
+            <p className="project-summary">An in-progress dashboard project exploring how automation workflows can be organised and monitored from one place. The concept brings workflow status, execution history, errors, and performance insights into a single interface.</p>
+            <div className="project-details"><span>PROJECT FOCUS</span><p>Workflow organisation · Execution monitoring · Run history · Performance insights</p></div>
             <div className="project-tags"><span>n8n</span><span>Make</span><span>WhatsApp</span><span>AI-assisted workflows</span></div>
             <p className="project-footnote">Currently being developed. External integrations are not presented as active until configured and verified.</p>
           </article>
@@ -74,8 +74,8 @@ export default function App() {
             <div className="project-card-top"><span className="project-type"><BriefcaseBusiness size={14}/> DIGITAL BUSINESS</span><span className="project-state project-state-brand">BRAND PROJECT</span></div>
             <div className="project-symbol project-symbol-pink"><BriefcaseBusiness size={27}/></div>
             <h3>GadgetGeeks</h3>
-            <p className="project-summary">A technology and gadget brand with an established visual identity. A space to document its brand work, product communication, and digital content.</p>
-            <div className="project-details"><span>PROJECT FOCUS</span><p>Brand identity · Technology content · Digital presentation</p></div>
+            <p className="project-summary">A technology and gadget brand built around an established visual identity. This project highlights the brand's presentation and the role of consistent visuals and clear, technology-focused content.</p>
+            <div className="project-details"><span>PROJECT FOCUS</span><p>Brand identity · Gadget-focused content · Digital brand presentation</p></div>
             <div className="project-tags"><span>Brand development</span><span>Gadgets</span><span>Digital creativity</span></div>
             <p className="project-footnote">Brand elements are treated as established assets and are not changed without approval.</p>
           </article>
