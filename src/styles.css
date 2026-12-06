@@ -97,3 +97,10 @@ body{background:radial-gradient(ellipse at 78% 10%,rgba(91,25,190,.19),transpare
 .contact-email-address a{color:#bda8d6;text-decoration:underline;text-decoration-color:rgba(32,217,242,.55);text-underline-offset:4px}
 .contact-email-address a:hover{color:#20d9f2}
 @media(max-width:720px){.contact-email-button{width:100%}.contact-email-address{text-align:center}}
+
+
+/* Keyboard accessibility */
+.skip-link{position:fixed;z-index:20;top:12px;left:12px;padding:12px 16px;border:1px solid #20d9f2;border-radius:5px;background:#120825;color:#fff;font-size:13px;transform:translateY(-160%);transition:transform .18s}
+.skip-link:focus{transform:translateY(0)}
+:where(a,button,[tabindex]):focus-visible{outline:2px solid #20d9f2;outline-offset:4px;border-radius:4px}
+@media(forced-colors:active){:where(a,button,[tabindex]):focus-visible{outline:2px solid Highlight}}
