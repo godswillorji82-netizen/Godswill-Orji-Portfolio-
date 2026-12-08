@@ -24,12 +24,16 @@ export default function App() {
           <div className="hero-actions"><a className="button button-primary" href="#skills">Explore what I do <ArrowUpRight size={17}/></a><a className="button button-quiet" href="#about">A little about me <ArrowDown size={16}/></a></div>
           <div className="hero-footnote"><span className="footnote-line"/> CURIOUS BY NATURE. BUILT THROUGH EXPERIMENTATION.</div>
         </div>
-        <div className="hero-art" aria-label="Abstract digital network illustration">
-          <div className="orbit orbit-outer"/><div className="orbit orbit-middle"/><div className="orbit orbit-inner"/>
-          <div className="orbit-node node-top"/><div className="orbit-node node-right"/><div className="orbit-node node-bottom"/><div className="orbit-node node-left"/>
-          <div className="hero-core"><div className="core-glow"/><span className="core-monogram">GO</span><span className="core-caption">IDEAS / SYSTEMS / IMPACT</span></div>
-          <div className="floating-chip chip-ai"><Bot size={15}/> AI + AUTOMATION</div><div className="floating-chip chip-code"><Code2 size={15}/> VIBE CODING</div><div className="floating-chip chip-build"><Layers3 size={15}/> DIGITAL BUILDING</div>
-          <div className="art-index">FIG. 001 <span>—</span> THE BUILDER'S MINDSET</div>
+        <div className="hero-art hero-portrait-wrap" aria-label="Portrait of Godswill Orji">
+          <div className="portrait-frame">
+            <div className="portrait-frame-glow"/>
+            <img className="hero-portrait" src="/gwillz-portrait.jpg" alt="Godswill Orji wearing a white shirt, photographed in a studio" />
+            <div className="portrait-caption"><span className="portrait-caption-dot"/> GODSWILL ORJI <span>·</span> THE BUILDER</div>
+          </div>
+          <div className="portrait-orbit portrait-orbit-one"/>
+          <div className="portrait-orbit portrait-orbit-two"/>
+          <div className="portrait-chip portrait-chip-top"><span/> AI AUTOMATION BUILDER</div>
+          <div className="portrait-chip portrait-chip-bottom">IDEAS / SYSTEMS / IMPACT</div>
         </div>
         <a className="scroll-cue" href="#about"><span/> SCROLL TO EXPLORE</a>
       </section>
