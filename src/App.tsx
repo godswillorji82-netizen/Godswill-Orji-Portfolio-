@@ -61,6 +61,7 @@ export default function App() {
             <div className="project-details"><span>PROJECT FOCUS</span><p>Workflow organisation · Execution monitoring · Run history · Performance insights</p></div>
             <div className="project-tags"><span>n8n</span><span>Make</span><span>WhatsApp</span><span>AI-assisted workflows</span></div>
             <p className="project-footnote">Currently being developed. External integrations are not presented as active until configured and verified.</p>
+            <a className="project-preview-link" href="https://id-preview--42ccdf53-28b7-4ba2-8234-864dabf9acbf.lovable.app" target="_blank" rel="noopener noreferrer">Open project preview <ArrowUpRight size={15}/></a>
           </article>
           <article className="project-card">
             <div className="project-card-top"><span className="project-type"><BriefcaseBusiness size={14}/> DIGITAL BUSINESS</span><span className="project-state project-state-brand">BRAND PROJECT</span></div>
@@ -70,7 +71,30 @@ export default function App() {
             <div className="project-details"><span>PROJECT FOCUS</span><p>Brand identity · Gadget-focused content · Digital brand presentation</p></div>
             <div className="project-tags"><span>Brand development</span><span>Gadgets</span><span>Digital creativity</span></div>
             <p className="project-footnote">Brand elements are treated as established assets and are not changed without approval.</p>
+            <a className="project-preview-link" href="#gadgetgeeks-preview">Explore brand showcase <ArrowDown size={15}/></a>
           </article>
+        </div>
+      </div>
+        <div className="project-preview-list" aria-label="Project preview details">
+          <details className="project-preview-panel" id="ai-hub-preview">
+            <summary><span><Workflow size={17}/> AI Automation Hub — project overview</span><ArrowDown size={16}/></summary>
+            <div className="project-preview-content">
+              <p>An automation dashboard concept for organising workflows and monitoring activity, execution history, errors, and performance from one place.</p>
+              <div className="project-preview-points"><span>Workflow management</span><span>Execution history</span><span>Analytics and errors</span><span>n8n / Make connectivity</span></div>
+              <p className="project-preview-status">In development. Integrations and live workflow data are only represented as active once configured and verified.</p>
+              <a className="project-preview-link" href="https://id-preview--42ccdf53-28b7-4ba2-8234-864dabf9acbf.lovable.app" target="_blank" rel="noopener noreferrer">Open current build preview <ArrowUpRight size={15}/></a>
+            </div>
+          </details>
+          <details className="project-preview-panel" id="gadgetgeeks-preview">
+            <summary><span><BriefcaseBusiness size={17}/> GADGETGEEKS — brand showcase</span><ArrowDown size={16}/></summary>
+            <div className="project-preview-content">
+              <p>GADGETGEEKS is my operating gadget and technology business. Its visual identity is built around a black base, neon-lime green and white, the GG phone-outline logo, and the tagline “WHERE GADGET MEETS GENIUS.”</p>
+              <div className="gadgetgeeks-brand-preview" aria-label="GADGETGEEKS brand colours">
+                <span className="gg-swatch gg-black">BLACK</span><span className="gg-swatch gg-lime">NEON LIME</span><span className="gg-swatch gg-white">WHITE</span>
+              </div>
+              <p className="project-preview-status">Brand showcase overview. Product imagery and public storefront links can be added when the approved assets and destination are ready.</p>
+            </div>
+          </details>
         </div>
       </div></section>
 <section className="content-section work-section" id="services"><div className="section-wrap">
