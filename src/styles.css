@@ -264,3 +264,10 @@ body{font-size:16px}
 .gg-lime{background:#b7f500;color:#101400}
 .gg-white{background:#fff;color:#111}
 @media(max-width:720px){.project-preview-panel summary{font-size:13px;padding:15px}.project-preview-content{padding:0 15px 18px}.project-preview-content>p{font-size:13px}.project-preview-link{width:100%;justify-content:center}}
+
+
+/* Verified project screenshot preview */
+.project-image-frame{position:relative;overflow:hidden;margin:22px 0 24px;border:1px solid rgba(32,217,242,.3);border-radius:7px;background:#080615;aspect-ratio:16/9;box-shadow:0 12px 34px rgba(0,0,0,.28)}
+.project-image{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+.project-image-caption{position:absolute;right:9px;bottom:9px;padding:7px 9px;border:1px solid rgba(32,217,242,.32);border-radius:3px;background:rgba(7,5,22,.88);color:#b9f7ff;font:9px var(--mono);letter-spacing:.06em}
+@media(max-width:720px){.project-image-frame{margin:18px 0 20px}.project-image-caption{font-size:8px;left:8px;right:auto}}
