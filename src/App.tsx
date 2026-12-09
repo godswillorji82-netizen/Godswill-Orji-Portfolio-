@@ -74,7 +74,6 @@ export default function App() {
             <a className="project-preview-link" href="#gadgetgeeks-preview">Explore brand showcase <ArrowDown size={15}/></a>
           </article>
         </div>
-      </div>
         <div className="project-preview-list" aria-label="Project preview details">
           <details className="project-preview-panel" id="ai-hub-preview">
             <summary><span><Workflow size={17}/> AI Automation Hub — project overview</span><ArrowDown size={16}/></summary>
