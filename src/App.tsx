@@ -55,6 +55,7 @@ export default function App() {
         <div className="project-grid">
           <article className="project-card project-card-featured">
             <div className="project-card-top"><span className="project-type"><Workflow size={14}/> AI & AUTOMATION</span><span className="project-state"><i/> IN DEVELOPMENT</span></div>
+            <div className="project-image-frame"><img className="project-image" src="https://screenshot2.lovable.dev/lovp_52kw610pty93r8y1adbsdzr4bg/228dc341ef4cf946af37052ae485e24f_1796758430870.png" alt="Screenshot of the actual AI Automation Hub project dashboard from Lovable" loading="lazy" /><span className="project-image-caption">ACTUAL PROJECT SCREENSHOT · 8 DEC 2026</span></div>
             <div className="project-symbol"><Workflow size={27}/></div>
             <h3>AI Automation Hub</h3>
             <p className="project-summary">An in-progress dashboard project exploring how automation workflows can be organised and monitored from one place. The concept brings workflow status, execution history, errors, and performance insights into a single interface.</p>
