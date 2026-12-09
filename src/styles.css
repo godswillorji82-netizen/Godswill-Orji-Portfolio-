@@ -240,3 +240,27 @@ body{font-size:16px}
 .contact-details span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 .contact-details svg{flex:0 0 auto;color:#20d9f2}
 @media(max-width:720px){.contact-details{align-items:flex-start;flex-direction:column;gap:10px;font-size:12px}.contact-details span{white-space:normal}}
+
+
+/* Interactive project preview actions and expandable project showcases */
+.project-preview-link{display:inline-flex;align-items:center;gap:9px;align-self:flex-start;margin-top:17px;padding:11px 14px;border:1px solid rgba(32,217,242,.38);border-radius:5px;color:#dffaff;background:rgba(32,217,242,.07);font-size:13px;font-weight:600;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.project-preview-link:hover{transform:translateY(-2px);border-color:rgba(32,217,242,.75);background:rgba(32,217,242,.13)}
+.project-preview-list{display:grid;gap:12px;margin-top:22px}
+.project-preview-panel{border:1px solid rgba(163,60,255,.28);border-radius:8px;background:rgba(12,7,31,.72);overflow:hidden}
+.project-preview-panel summary{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:62px;padding:16px 20px;cursor:pointer;list-style:none;color:#f0e8fa;font:600 15px var(--display)}
+.project-preview-panel summary::-webkit-details-marker{display:none}
+.project-preview-panel summary span{display:flex;align-items:center;gap:10px}
+.project-preview-panel summary span svg{color:#20d9f2}
+.project-preview-panel summary>svg{color:#ff78c8;transition:transform .2s}
+.project-preview-panel[open] summary>svg{transform:rotate(180deg)}
+.project-preview-content{padding:0 20px 21px;border-top:1px solid rgba(163,60,255,.16)}
+.project-preview-content>p{max-width:800px;color:#c4b6d7;font-size:14px;line-height:1.8}
+.project-preview-points{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+.project-preview-points span{padding:7px 10px;border:1px solid rgba(255,60,172,.2);border-radius:4px;color:#e2c9e9;background:rgba(255,60,172,.04);font-size:12px}
+.project-preview-content .project-preview-status{color:#9f91b3;font-size:12px}
+.gadgetgeeks-brand-preview{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
+.gg-swatch{display:inline-flex;align-items:center;justify-content:center;min-width:105px;min-height:42px;padding:8px 12px;border-radius:4px;font:10px var(--mono);letter-spacing:.08em}
+.gg-black{border:1px solid #4b4657;background:#080808;color:#fff}
+.gg-lime{background:#b7f500;color:#101400}
+.gg-white{background:#fff;color:#111}
+@media(max-width:720px){.project-preview-panel summary{font-size:13px;padding:15px}.project-preview-content{padding:0 15px 18px}.project-preview-content>p{font-size:13px}.project-preview-link{width:100%;justify-content:center}}
