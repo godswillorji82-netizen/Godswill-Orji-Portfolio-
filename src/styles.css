@@ -177,3 +177,59 @@ body{background:radial-gradient(ellipse at 78% 10%,rgba(91,25,190,.19),transpare
 @media(max-width:1000px){.hero-portrait-wrap{min-height:490px}.portrait-frame{height:420px;width:min(330px,78%)}}
 @media(max-width:720px){.hero-portrait-wrap{width:100%;min-height:430px;margin:5px 0 20px;transform:none}.portrait-frame{height:390px;width:min(300px,76%)}.portrait-orbit-one{width:360px;height:360px}.portrait-orbit-two{width:390px;height:310px}.portrait-chip-top{right:-2%;top:12%}.portrait-chip-bottom{display:none}}
 @media(max-width:390px){.hero-portrait-wrap{min-height:390px}.portrait-frame{height:350px;width:76%}.portrait-chip{font-size:7px;padding:9px}.portrait-caption{font-size:7px}}
+
+
+/* Readability pass: increase supporting text and interface typography */
+body{font-size:16px}
+.main-nav{font-size:14px;gap:30px}
+.wordmark{font-size:13px}
+.eyebrow{font-size:10px}
+.hero-kicker{font-size:11px}
+.hero-description{font-size:17px;line-height:1.8}
+.button{font-size:14px;min-height:48px}
+.hero-footnote,.art-index,.scroll-cue,.strip-label,.section-index,.approach-number,.approach-label,.work-status,.work-placeholder-count,.footer-note,.back-top{font-size:10px}
+.strip-items{font-size:13px}
+.section-aside{font-size:14px}
+.about-statement p{font-size:28px}
+.about-body p{font-size:15px;line-height:1.85}
+.focus-card h3,.approach-row h3,.work-placeholder h3,.service-card h3,.skill-card h3{font-size:20px}
+.focus-card p,.approach-row p,.work-placeholder p,.skill-card p,.service-card p,.testimonial-empty p,.review-panel p:not(.section-index),.faq-list details>p{font-size:14px;line-height:1.8}
+.tag-list span,.project-tags span,.skill-tags span{font-size:11px}
+.project-type,.project-state,.project-details>span{font-size:10px}
+.project-card h3{font-size:27px}
+.project-summary{font-size:14px;line-height:1.8}
+.project-details p{font-size:13px}
+.project-footnote{font-size:12px}
+.education-copy h3{font-size:19px}
+.education-copy p{font-size:14px}
+.education-label,.education-year{font-size:10px}
+.contact-copy{font-size:15px}
+.contact-note{font-size:12px}
+.contact-email-address{font-size:12px}
+.portrait-caption,.portrait-chip{font-size:10px}
+.faq-list summary{font-size:17px}
+.review-panel h2{font-size:27px}
+@media(max-width:720px){
+  .main-nav{font-size:15px}
+  .hero-kicker{font-size:10px}
+  .hero-description{font-size:16px;line-height:1.8}
+  .hero-footnote,.art-index,.scroll-cue,.strip-label,.section-index,.approach-number,.approach-label,.work-status,.footer-note,.back-top{font-size:9px}
+  .strip-items{font-size:12px}
+  .section-heading h2{font-size:39px}
+  .section-aside{font-size:13px}
+  .about-statement p{font-size:25px}
+  .about-body p{font-size:14px}
+  .focus-card h3,.approach-row h3,.work-placeholder h3,.service-card h3,.skill-card h3{font-size:19px}
+  .focus-card p,.approach-row p,.work-placeholder p,.skill-card p,.service-card p,.testimonial-empty p,.review-panel p:not(.section-index),.faq-list details>p{font-size:13px}
+  .project-card h3{font-size:24px}
+  .project-summary{font-size:13px}
+  .project-details p{font-size:12px}
+  .project-footnote{font-size:11px}
+  .contact-copy{font-size:14px}
+  .faq-list summary{font-size:15px}
+}
+@media(max-width:390px){
+  .hero-description{font-size:15px}
+  .section-heading h2{font-size:36px}
+  .about-body p{font-size:13px}
+}
