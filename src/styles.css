@@ -233,3 +233,10 @@ body{font-size:16px}
   .section-heading h2{font-size:36px}
   .about-body p{font-size:13px}
 }
+
+
+/* Plain-text contact details beneath the hero contact actions */
+.contact-details{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:22px;color:#d4c5e6;font-size:12px;line-height:1.7}
+.contact-details span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.contact-details svg{flex:0 0 auto;color:#20d9f2}
+@media(max-width:720px){.contact-details{align-items:flex-start;flex-direction:column;gap:10px;font-size:12px}.contact-details span{white-space:normal}}
