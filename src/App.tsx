@@ -66,13 +66,14 @@ export default function App() {
           </article>
           <article className="project-card">
             <div className="project-card-top"><span className="project-type"><BriefcaseBusiness size={14}/> DIGITAL BUSINESS</span><span className="project-state project-state-brand">BRAND PROJECT</span></div>
+            <img className="gadgetgeeks-project-artwork" src="/gadgetgeeks-brand.webp" alt="Original GADGETGEEKS brand artwork with the GG phone-outline logo and WHERE GADGET MEETS GENIUS tagline" loading="lazy" />
             <div className="project-symbol project-symbol-pink"><BriefcaseBusiness size={27}/></div>
             <h3>GadgetGeeks</h3>
             <p className="project-summary">A technology and gadget brand built around an established visual identity. This project highlights the brand's presentation and the role of consistent visuals and clear, technology-focused content.</p>
             <div className="project-details"><span>PROJECT FOCUS</span><p>Brand identity · Gadget-focused content · Digital brand presentation</p></div>
             <div className="project-tags"><span>Brand development</span><span>Gadgets</span><span>Digital creativity</span></div>
             <p className="project-footnote">Brand elements are treated as established assets and are not changed without approval.</p>
-            <a className="project-preview-link" href="#gadgetgeeks-preview">Explore brand showcase <ArrowDown size={15}/></a>
+            <a className="project-preview-link" href="#gadgetgeeks-preview">Explore GADGETGEEKS <ArrowDown size={15}/></a>
           </article>
         </div>
         <div className="project-preview-list" aria-label="Project preview details">
