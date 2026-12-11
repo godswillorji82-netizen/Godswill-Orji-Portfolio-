@@ -66,7 +66,7 @@ export default function App() {
           </article>
           <article className="project-card">
             <div className="project-card-top"><span className="project-type"><BriefcaseBusiness size={14}/> DIGITAL BUSINESS</span><span className="project-state project-state-brand">BRAND PROJECT</span></div>
-            <div className="gadgetgeeks-artwork-pending">Approved GADGETGEEKS brand artwork will appear here.</div>
+            <div className="gadgetgeeks-artwork-frame"><img className="gadgetgeeks-artwork" src="/file_00000000f34072469c3cfef6550567dc.png" alt="Original GADGETGEEKS brand artwork" loading="lazy" /></div>
             <div className="project-symbol project-symbol-pink"><BriefcaseBusiness size={27}/></div>
             <h3>GadgetGeeks</h3>
             <p className="project-summary">A technology and gadget brand built around an established visual identity. This project highlights the brand's presentation and the role of consistent visuals and clear, technology-focused content.</p>
